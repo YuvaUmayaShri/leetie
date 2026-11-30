@@ -1,0 +1,36 @@
+# ──────────────────────────────────────────────────
+# Problem  : 1357. Apply Discount Every n Orders
+# Difficulty: Medium
+# Tags     : Array, Hash Table, Design
+# Link     : https://leetcode.com/problems/apply-discount-every-n-orders/
+# Runtime  : 27 ms (beats 62%)
+# Memory   : 30708000 (beats 54%)
+# Language : python3
+# Copyright: (c) 2026 YuvaUmayaShri. All rights reserved.
+# Synced by: leetie
+# ──────────────────────────────────────────────────
+
+class Cashier:
+
+    def __init__(self, n: int, discount: int, products: List[int], prices: List[int]):
+        self.n = n
+        self.discount = discount
+        self.count = 0
+
+        self.price_map = {}
+        for i in range(len(products)):
+            self.price_map[products[i]] = prices[i]
+
+    def getBill(self, product: List[int], amount: List[int]) -> float:
+        self.count += 1
+
+        total = 0.0
+
+        for i in range(len(product)):
+            total += self.price_map[product[i]] * amount[i]
+
+        if self.count % self.n == 0:
+            total *= (100 - self.discount) / 100
+
+        return total
+        
