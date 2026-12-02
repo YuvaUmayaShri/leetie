@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 449 Solved
+## Progress Summary: 450 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -389,6 +389,7 @@
 | perfect-squares | Perfect Squares | Medium | c | [Problem](https://leetcode.com/problems/perfect-squares/) | [Solution](./solutions/Medium/0279-perfect-squares/solution.c) |
 | permutation-in-string | Permutation in String | Medium | c | [Problem](https://leetcode.com/problems/permutation-in-string/) | [Solution](./solutions/Medium/0567-permutation-in-string/solution.c) |
 | permutation-sequence | Permutation Sequence | Hard | c | [Problem](https://leetcode.com/problems/permutation-sequence/) | [Solution](./solutions/Hard/0060-permutation-sequence/solution.c) |
+| plus-one | Plus One | Easy | java | [Problem](https://leetcode.com/problems/plus-one/) | [Solution](./solutions/Easy/0066-plus-one/solution.java) |
 | print-words-vertically | Print Words Vertically | Medium | cpp | [Problem](https://leetcode.com/problems/print-words-vertically/) | [Solution](./solutions/Medium/1324-print-words-vertically/solution.cpp) |
 | process-restricted-friend-requests | Process Restricted Friend Requests | Hard | c | [Problem](https://leetcode.com/problems/process-restricted-friend-requests/) | [Solution](./solutions/Hard/2076-process-restricted-friend-requests/solution.c) |
 | process-tasks-using-servers | Process Tasks Using Servers | Medium | python3 | [Problem](https://leetcode.com/problems/process-tasks-using-servers/) | [Solution](./solutions/Medium/1882-process-tasks-using-servers/solution.py) |
